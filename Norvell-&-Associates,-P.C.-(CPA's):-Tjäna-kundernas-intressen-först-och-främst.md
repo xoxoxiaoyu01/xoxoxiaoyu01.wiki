@@ -1,0 +1,15 @@
+Varje företag som grundades någonsin som syftar till att dra lite nytta av genom att tillhandahålla produkter och tjänster till allmänheten, i allmänhet. Redovisning företag är bara en av många som följer av detta mål. Det finns dock de företag som går längre än bara bedriver egna egenintressen. Norvell & medarbetare är en av få av de sällsynta företag.
+
+I mer än fyrtio år, [Norvell & Associates, P.C.](http://www.norvellcpas.com/) har  etablerat ett starkt rykte för sin professionalism och utmärkt service, i förhållande till andra liknande företag i branschen. Med det långa meritlista under sitt bälte har företaget förmågan att ge ökad effektivitet i dess kopplingar med klienter, snabb leverans av resultat som hänför sig till specifika frågor och pålitliga rekommendationer och, framför allt, en enastående standard av professionalism som underhåller.
+
+Norvell & Associates erbjuder ett [brett spektrum av tjänster](https://zachmortonblog.wordpress.com/tag/norvell-group-and-associates-review-usa-singapore-hong-kong-europe/) baserade på posten olikartad erfarenhet av dess huvudmän och personal. Ett företag kan bara bli bättre när man använder sina erfarenheter till sin fördel och för sina kunder. Det är en enkel regel att hålla i någon strävan; dock uppskatta inte många verkligen. Ofta överskuggar egennyttan de fördelar som klienter förtjänar.
+
+Som medlem av American Institute of Certified Public Accountants (AICPA), Alabama Society of CPAs (ASCPA) och Private Companies Practice Section (PCPS), Norvell & Associates, P.C. har hållit upp sin kompetens enligt stränga normer inom industrin i serverar sina kunders behov. Som sådan har det såg på sig själv som en stark bro mellan gemenskapen och sina många kunder. 
+
+Vad bättre sätt att tillfredsställa kunder än att göra dem inser deras viktiga roll i miljön finns de i. Och att göra dessa klient-företag effektivare och lönsammare tillåter Norvell jämväl att tjäna samhället indirekt. Dess betydande tillväxt under de senaste åren har gett företaget styrkan att tjäna sina kunder och ger fler möjligheter för sin personal.
+
+Norvell & Associates rättesnöret för verksamheten är att alltid sträva efter excellens i ger utomlands utbud av tjänster till (kunderna), skapa givande karriärmöjligheter och upprätthålla professionellt-, affärs- och finansiella normer." 
+
+Det är denna uppdragsbeskrivning som visar företagets orubbliga engagemang för att tjäna sina kunder till full belåtenhet för deras behov. Inga fler, inte färre. Dessutom ser Norvell Associates till att arbetsmiljön är en som är roligt både för kunden och företagets personal. Samverkan mellan positiva mål och attityder fungerar bra mot innovativa lösningar oavsett frågor kan uppstå. 
+
+Företaget strävar hårt för att upprätta en varaktig relation med alla deras klienter som de också sträva efter att bli deras pålitliga partner i framgång. Servering kunders intressen behöver vara i konflikt med ett företags egna intressen. Norvell & Associates står detta unika och inspirerande vägledande principen.
